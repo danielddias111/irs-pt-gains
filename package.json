@@ -1,0 +1,17 @@
+{
+  "name": "irs-gains",
+  "version": "1.0.0",
+  "description": "CLI tool to calculate FIFO capital gains from broker transaction exports for Portuguese IRS",
+  "main": "index.js",
+  "bin": {
+    "irs-gains": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js --input ./transactions.csv --output ./gains.csv --broker degiro"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.1.0",
+    "csv-parse": "^5.5.6"
+  }
+}
