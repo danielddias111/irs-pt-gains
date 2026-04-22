@@ -3,11 +3,13 @@
 const { Command } = require('commander');
 const path = require('path');
 const { DegiroAdapter } = require('./src/adapters/degiro');
+const { RevolutAdapter } = require('./src/adapters/revolut');
 const { calculateFifoMatches } = require('./src/engine/fifo');
 const { writeMatchedLotsCsv } = require('./src/exporters/csv');
 
 const brokerAdapters = {
   degiro: DegiroAdapter,
+  revolut: RevolutAdapter,
 };
 
 async function main() {
