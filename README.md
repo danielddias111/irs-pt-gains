@@ -6,14 +6,14 @@ A Node.js CLI tool that parses broker transaction exports, applies FIFO matching
 
 ## Features
 
-- Parses DEGIRO transaction CSV exports
+- Parses DEGIRO transaction CSV exports (also supports revolut)
 - Handles European number formats (`1.475,50`) and `DD-MM-YYYY` dates
 - Applies FIFO matching per ISIN across full transaction history
 - Splits sell transactions across multiple buy lots when needed
 - Allocates FX fees and commissions proportionally by matched quantity
 - Excludes unsold (open) positions from output
 - Covers all fiscal years found in the input file
-- Scalable adapter architecture — ready for Revolut, dividends, and interest in future versions
+- Scalable adapter architecture — ready for other platforms, dividends, and interest in future versions
 
 ---
 
@@ -26,7 +26,7 @@ A Node.js CLI tool that parses broker transaction exports, applies FIFO matching
 ## Installation
 
 ```bash
-git clone <your-repo>
+git clone git@github.com:danielddias111/irs-pt-gains.git
 cd irs-gains
 npm install
 ```
